@@ -257,7 +257,9 @@ automation:
 **Solutions**:
 1. Verify your email and password are correct by logging in at https://ista-vdm.at/
 2. Check if your account is active and has consumption data
-3. Try reconfiguring the integration with updated credentials
+3. If you changed your password after setup, see
+   [Updating Credentials / Re-authentication](#updating-credentials--re-authentication):
+   Home Assistant asks for the new password when the stored one is rejected
 
 ### No Data Available
 
